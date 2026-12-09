@@ -1,0 +1,118 @@
+<svg class="rich-terminal" viewBox="0 0 1385 416.0" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-2639986593-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-2639986593-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-2639986593-r1 { fill: #c5c8c6;font-weight: bold }
+.terminal-2639986593-r2 { fill: #c5c8c6 }
+.terminal-2639986593-r3 { fill: #cc555a;font-weight: bold }
+.terminal-2639986593-r4 { fill: #98a84b;font-weight: bold }
+.terminal-2639986593-r5 { fill: #868887 }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-2639986593-clip-terminal">
+      <rect x="0" y="0" width="1365.3999999999999" height="365.0" />
+    </clipPath>
+    <clipPath id="terminal-2639986593-line-0">
+    <rect x="0" y="1.5" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-1">
+    <rect x="0" y="25.9" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-2">
+    <rect x="0" y="50.3" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-3">
+    <rect x="0" y="74.7" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-4">
+    <rect x="0" y="99.1" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-5">
+    <rect x="0" y="123.5" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-6">
+    <rect x="0" y="147.9" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-7">
+    <rect x="0" y="172.3" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-8">
+    <rect x="0" y="196.7" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-9">
+    <rect x="0" y="221.1" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-10">
+    <rect x="0" y="245.5" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-11">
+    <rect x="0" y="269.9" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-12">
+    <rect x="0" y="294.3" width="1366.4" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2639986593-line-13">
+    <rect x="0" y="318.7" width="1366.4" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1383" height="414" rx="8"/><text class="terminal-2639986593-title" fill="#c5c8c6" text-anchor="middle" x="691" y="27">mathcheck&#160;--demo</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-2639986593-clip-terminal)">
+    
+    <g class="terminal-2639986593-matrix">
+    <text class="terminal-2639986593-r1" x="0" y="20" textLength="1329.8" clip-path="url(#terminal-2639986593-line-0)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Is&#160;the&#160;model&#x27;s&#160;answer&#160;right?&#160;&#160;(tricky&#160;cases&#160;where&#160;Math-Verify&#160;slips)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="20" textLength="12.2" clip-path="url(#terminal-2639986593-line-0)">
+</text><text class="terminal-2639986593-r1" x="24.4" y="44.4" textLength="134.2" clip-path="url(#terminal-2639986593-line-1)">reference&#160;&#160;</text><text class="terminal-2639986593-r1" x="207.4" y="44.4" textLength="170.8" clip-path="url(#terminal-2639986593-line-1)">model&#160;answer&#160;&#160;</text><text class="terminal-2639986593-r1" x="427" y="44.4" textLength="134.2" clip-path="url(#terminal-2639986593-line-1)">Math-Verify</text><text class="terminal-2639986593-r1" x="610" y="44.4" textLength="134.2" clip-path="url(#terminal-2639986593-line-1)">mathcheck&#160;&#160;</text><text class="terminal-2639986593-r1" x="793" y="44.4" textLength="512.4" clip-path="url(#terminal-2639986593-line-1)">why&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="44.4" textLength="12.2" clip-path="url(#terminal-2639986593-line-1)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="68.8" textLength="134.2" clip-path="url(#terminal-2639986593-line-2)">3&#160;hours&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="68.8" textLength="170.8" clip-path="url(#terminal-2639986593-line-2)">180&#160;minutes&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="68.8" textLength="134.2" clip-path="url(#terminal-2639986593-line-2)">✗&#160;different</text><text class="terminal-2639986593-r4" x="610" y="68.8" textLength="134.2" clip-path="url(#terminal-2639986593-line-2)">✓&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r5" x="793" y="68.8" textLength="512.4" clip-path="url(#terminal-2639986593-line-2)">180&#160;minutes&#160;=&#160;3&#160;hours&#160;(unit&#160;conversion)&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="68.8" textLength="12.2" clip-path="url(#terminal-2639986593-line-2)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="93.2" textLength="134.2" clip-path="url(#terminal-2639986593-line-3)">1&#160;kg&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="93.2" textLength="170.8" clip-path="url(#terminal-2639986593-line-3)">1&#160;g&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="93.2" textLength="134.2" clip-path="url(#terminal-2639986593-line-3)">✗&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r4" x="610" y="93.2" textLength="134.2" clip-path="url(#terminal-2639986593-line-3)">✓&#160;different</text><text class="terminal-2639986593-r5" x="793" y="93.2" textLength="512.4" clip-path="url(#terminal-2639986593-line-3)">1&#160;g&#160;≠&#160;1&#160;kg&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="93.2" textLength="12.2" clip-path="url(#terminal-2639986593-line-3)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="117.6" textLength="134.2" clip-path="url(#terminal-2639986593-line-4)">0°C&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="117.6" textLength="170.8" clip-path="url(#terminal-2639986593-line-4)">32°F&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="117.6" textLength="134.2" clip-path="url(#terminal-2639986593-line-4)">✗&#160;different</text><text class="terminal-2639986593-r4" x="610" y="117.6" textLength="134.2" clip-path="url(#terminal-2639986593-line-4)">✓&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r5" x="793" y="117.6" textLength="512.4" clip-path="url(#terminal-2639986593-line-4)">32°F&#160;=&#160;0°C&#160;(temperature&#160;conversion)&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="117.6" textLength="12.2" clip-path="url(#terminal-2639986593-line-4)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="142" textLength="134.2" clip-path="url(#terminal-2639986593-line-5)">0°C&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="142" textLength="170.8" clip-path="url(#terminal-2639986593-line-5)">0°F&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="142" textLength="134.2" clip-path="url(#terminal-2639986593-line-5)">✗&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r4" x="610" y="142" textLength="134.2" clip-path="url(#terminal-2639986593-line-5)">✓&#160;different</text><text class="terminal-2639986593-r5" x="793" y="142" textLength="512.4" clip-path="url(#terminal-2639986593-line-5)">0°F&#160;≠&#160;0°C&#160;(temperature&#160;conversion)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="142" textLength="12.2" clip-path="url(#terminal-2639986593-line-5)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="166.4" textLength="134.2" clip-path="url(#terminal-2639986593-line-6)">$50&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="166.4" textLength="170.8" clip-path="url(#terminal-2639986593-line-6)">50&#160;cents&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="166.4" textLength="134.2" clip-path="url(#terminal-2639986593-line-6)">✗&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r4" x="610" y="166.4" textLength="134.2" clip-path="url(#terminal-2639986593-line-6)">✓&#160;different</text><text class="terminal-2639986593-r5" x="793" y="166.4" textLength="512.4" clip-path="url(#terminal-2639986593-line-6)">50&#160;cents&#160;≠&#160;$50&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="166.4" textLength="12.2" clip-path="url(#terminal-2639986593-line-6)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="190.8" textLength="134.2" clip-path="url(#terminal-2639986593-line-7)">π/4&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="190.8" textLength="170.8" clip-path="url(#terminal-2639986593-line-7)">45°&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="190.8" textLength="134.2" clip-path="url(#terminal-2639986593-line-7)">✗&#160;different</text><text class="terminal-2639986593-r4" x="610" y="190.8" textLength="134.2" clip-path="url(#terminal-2639986593-line-7)">✓&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r5" x="793" y="190.8" textLength="512.4" clip-path="url(#terminal-2639986593-line-7)">45°&#160;=&#160;π/4&#160;rad&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="190.8" textLength="12.2" clip-path="url(#terminal-2639986593-line-7)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="215.2" textLength="134.2" clip-path="url(#terminal-2639986593-line-8)">\frac{1}{3}</text><text class="terminal-2639986593-r2" x="207.4" y="215.2" textLength="170.8" clip-path="url(#terminal-2639986593-line-8)">0.\overline{3}</text><text class="terminal-2639986593-r3" x="427" y="215.2" textLength="134.2" clip-path="url(#terminal-2639986593-line-8)">✗&#160;different</text><text class="terminal-2639986593-r4" x="610" y="215.2" textLength="134.2" clip-path="url(#terminal-2639986593-line-8)">✓&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r5" x="793" y="215.2" textLength="512.4" clip-path="url(#terminal-2639986593-line-8)">same&#160;number&#160;(1/3)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="215.2" textLength="12.2" clip-path="url(#terminal-2639986593-line-8)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="239.6" textLength="134.2" clip-path="url(#terminal-2639986593-line-9)">\frac{1}{7}</text><text class="terminal-2639986593-r2" x="207.4" y="239.6" textLength="170.8" clip-path="url(#terminal-2639986593-line-9)">0.142857&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="239.6" textLength="134.2" clip-path="url(#terminal-2639986593-line-9)">✗&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r4" x="610" y="239.6" textLength="134.2" clip-path="url(#terminal-2639986593-line-9)">✓&#160;different</text><text class="terminal-2639986593-r5" x="793" y="239.6" textLength="512.4" clip-path="url(#terminal-2639986593-line-9)">0.142857&#160;is&#160;\frac{1}{7}&#160;rounded,&#160;not&#160;exact</text><text class="terminal-2639986593-r2" x="1366.4" y="239.6" textLength="12.2" clip-path="url(#terminal-2639986593-line-9)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="264" textLength="134.2" clip-path="url(#terminal-2639986593-line-10)">(0,&#160;1]&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="264" textLength="170.8" clip-path="url(#terminal-2639986593-line-10)">0&#160;&lt;&#160;x&#160;\le&#160;1&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="264" textLength="134.2" clip-path="url(#terminal-2639986593-line-10)">✗&#160;different</text><text class="terminal-2639986593-r4" x="610" y="264" textLength="134.2" clip-path="url(#terminal-2639986593-line-10)">✓&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r5" x="793" y="264" textLength="512.4" clip-path="url(#terminal-2639986593-line-10)">same&#160;set:&#160;(0,&#160;1]&#160;=&#160;(0,&#160;1]&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="264" textLength="12.2" clip-path="url(#terminal-2639986593-line-10)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="288.4" textLength="134.2" clip-path="url(#terminal-2639986593-line-11)">1000000&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="288.4" textLength="170.8" clip-path="url(#terminal-2639986593-line-11)">1e6&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="288.4" textLength="134.2" clip-path="url(#terminal-2639986593-line-11)">✗&#160;different</text><text class="terminal-2639986593-r4" x="610" y="288.4" textLength="134.2" clip-path="url(#terminal-2639986593-line-11)">✓&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r5" x="793" y="288.4" textLength="512.4" clip-path="url(#terminal-2639986593-line-11)">same&#160;number&#160;(1000000)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="288.4" textLength="12.2" clip-path="url(#terminal-2639986593-line-11)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="312.8" textLength="134.2" clip-path="url(#terminal-2639986593-line-12)">e^{i\pi}&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="312.8" textLength="170.8" clip-path="url(#terminal-2639986593-line-12)">-1&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="312.8" textLength="134.2" clip-path="url(#terminal-2639986593-line-12)">✗&#160;different</text><text class="terminal-2639986593-r4" x="610" y="312.8" textLength="134.2" clip-path="url(#terminal-2639986593-line-12)">✓&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r5" x="793" y="312.8" textLength="512.4" clip-path="url(#terminal-2639986593-line-12)">same&#160;number&#160;(-1)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="312.8" textLength="12.2" clip-path="url(#terminal-2639986593-line-12)">
+</text><text class="terminal-2639986593-r2" x="24.4" y="337.2" textLength="134.2" clip-path="url(#terminal-2639986593-line-13)">C&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="207.4" y="337.2" textLength="170.8" clip-path="url(#terminal-2639986593-line-13)">Option&#160;(C)&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r3" x="427" y="337.2" textLength="134.2" clip-path="url(#terminal-2639986593-line-13)">✗&#160;different</text><text class="terminal-2639986593-r4" x="610" y="337.2" textLength="134.2" clip-path="url(#terminal-2639986593-line-13)">✓&#160;same&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r5" x="793" y="337.2" textLength="512.4" clip-path="url(#terminal-2639986593-line-13)">choice&#160;&#x27;C&#x27;&#160;=&#160;C&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2639986593-r2" x="1366.4" y="337.2" textLength="12.2" clip-path="url(#terminal-2639986593-line-13)">
+</text><text class="terminal-2639986593-r5" x="0" y="361.6" textLength="988.2" clip-path="url(#terminal-2639986593-line-14)">✗&#160;=&#160;wrong&#160;verdict&#160;from&#160;Math-Verify&#160;0.9&#160;(default&#160;settings).&#160;&#160;pip&#160;install&#160;mathcheck</text><text class="terminal-2639986593-r2" x="1366.4" y="361.6" textLength="12.2" clip-path="url(#terminal-2639986593-line-14)">
+</text>
+    </g>
+    </g>
+</svg>

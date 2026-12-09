@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mathcheck"
+version = "0.1.0"
+description = "Is this math answer right? A unit-aware, strict, explainable answer checker and RL reward for LLMs."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{ name = "Harish" }]
+keywords = ["llm", "math", "evaluation", "reward", "grpo", "rlvr", "verifier", "units"]
+dependencies = ["math-verify[antlr4_13_2]>=0.9", "sympy>=1.13"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "mathcheck-bench>=0.3"]
+
+[project.scripts]
+mathcheck = "mathcheck.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Harish-Mathematican/mathcheck"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mathcheck"]
