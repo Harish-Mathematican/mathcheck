@@ -3,7 +3,6 @@
 <p align="center"><b>Is the model's math answer right? A strict, unit-aware answer checker and RL reward for LLMs, and it tells you <i>why</i>.</b></p>
 
 <p align="center">
-  <a href="https://pypi.org/project/mathcheck/"><img src="https://img.shields.io/pypi/v/mathcheck" alt="PyPI"></a>
   <a href="https://github.com/Harish-Mathematican/mathcheck/actions"><img src="https://github.com/Harish-Mathematican/mathcheck/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
   <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="license">
 </p>
@@ -11,7 +10,7 @@
 <p align="center"><img src="assets/hero.png" alt="mathcheck vs Math-Verify on tricky answers" width="900"></p>
 
 ```bash
-pip install mathcheck
+pip install git+https://github.com/Harish-Mathematican/mathcheck
 mathcheck "3 hours" "180 minutes"   # ✓ equal  180 minutes = 3 hours (unit conversion)
 mathcheck "1 kg" "1 g"              # ✗ not equal  1 g ≠ 1 kg
 mathcheck --demo                    # the table above
@@ -74,7 +73,7 @@ Scored with [mathcheck-bench](https://github.com/Harish-Mathematican/mathcheck-b
 | Math-Verify 0.9 (default) | 74.4% | 82.9% | 32 | 6 |
 
 ```bash
-pip install mathcheck mathcheck-bench
+pip install "git+https://github.com/Harish-Mathematican/mathcheck" mathcheck-bench
 mathcheck-bench run --checker mathcheck:bench_checker --source all
 ```
 
